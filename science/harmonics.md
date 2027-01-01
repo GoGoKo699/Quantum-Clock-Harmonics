@@ -6,12 +6,12 @@
 
 For fixed polarization 0 < r ≤ 1 and integers m/√n → c in (0,∞), set
 
-> `g(x) = √(2/π) exp(−2x²),       G(x) = Σ over integers h of g(x+2hc),`  
-> `D = exp(−(1−r²)c²/(2r²)).`
+> g(x) = √(2/π) exp(−2x²),       G(x) = Σ over integers h of g(x+2hc),  
+> D = exp(−(1−r²)c²/(2r²)).
 
 For the deterministic [conversion problem](converter.md), the optimal worst-phase squared fidelity tends to
 
-> `1/2 + D ∫ from 0 to c of √(G(x)G(x+c)) dx.`
+> 1/2 + D ∫ from 0 to c of √(G(x)G(x+c)) dx.
 
 For measure and prepare the limiting value is 1/2 + exp(−c²/(2r²))/2. The former is strictly larger. The integral is at most 1/2 by the arithmetic-geometric mean inequality and normalization over a period.
 
@@ -21,7 +21,7 @@ The measured spin has L/n → r in probability. Indeed Jₓ/n concentrates at r/
 
 Take any deterministic sequence of such sectors L/n → r. Define z = (1−r)/(1+r) = exp(−2β), also valid at r = 1 by continuity. Let b(k) be the fair Binomial(L,1/2) probability. Let B(k,l) be the joint count probability in L independent pairs of fair bits whose correlation is z. A pair agrees with probability (1+z)/2 and either equal value is equally likely. In the symmetric excitation basis,
 
-> `R(k,l) = [(1−z)/(1−z^(L+1))] B(k,l)/√(b(k)b(l)).`
+> R(k,l) = \[(1−z)/(1−z\^(L+1))\] B(k,l)/√(b(k)b(l)).
 
 Indeed exp(βX) divided by exp β is the stochastic transition matrix of one such pair. Summing product entries between normalized uniform excitation vectors gives B divided by the geometric mean. The trace on the symmetric space is 1+z+…+z^L from the eigenbasis of X. This recovers the normalization and also the pure limit.
 
@@ -29,8 +29,8 @@ With u = 2(k−L/2)/√L and v = 2(l−L/2)/√L, apply the lattice local centra
 
 Put xₖ = (k−L/2)/√n. Substitution gives, uniformly on each bounded region,
 
-> `R(k,k) = g(xₖ)/√n + o(1/√n),`  
-> `R(k,l)/√(R(k,k)R(l,l)) = exp(−z(u−v)²/(2(1−z²))) + o(1).`
+> R(k,k) = g(xₖ)/√n + o(1/√n),  
+> R(k,l)/√(R(k,k)R(l,l)) = exp(−z(u−v)²/(2(1−z²))) + o(1).
 
 At l = k+m the second expression tends to D. The diagonal approximation is tight because the limiting density integrates to one and each R has trace one. By positivity the total weight of edges with either endpoint outside a growing central window is bounded by twice the square root of the diagonal tail, by Cauchy–Schwarz. Hence the entire edge family can be replaced in sum of absolute errors by D times the geometric means of pₖ = g(xₖ)/√n, with vanishing error. This works uniformly over the allocations aₖ in the finite optimization because all allocation multipliers lie in [0,1].
 

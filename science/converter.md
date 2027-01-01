@@ -14,8 +14,8 @@ Write L = 2j. The spin space is the symmetric space of L qubits, with excitation
 
 Let aₖ be the probability of output zero on input basis state k. Phase averaging keeps only matrix elements separated by m. For a channel with Kraus matrices B, a contributing coefficient is the inner product of the column of amplitudes B(0,k) over the Kraus labels with the column B(1,k+m). Its modulus is at most √(aₖ(1−aₖ₊ₘ)). Thus the best conditional fidelity is
 
-> `1/2 + max over 0 ≤ aₖ ≤ 1 of`  
-> `      Σ from k = 0 to L−m of R(k,k+m) √(aₖ(1−aₖ₊ₘ)).`
+> 1/2 + max over 0 ≤ aₖ ≤ 1 of  
+>       Σ from k = 0 to L−m of R(k,k+m) √(aₖ(1−aₖ₊ₘ)).
 
 For every k use one Kraus operator mapping k to zero with amplitude √aₖ and k+m to one with amplitude √(1−aₖ₊ₘ). Include labels k from −m through L, omitting terms outside the input space. Orthogonality of the two outputs makes the sum of the adjoint products identity. Each operator shifts charge by a fixed amount, hence the channel is covariant. All bounds are attained simultaneously. This is also an algorithm for any finite n using a concave objective on a box.
 
