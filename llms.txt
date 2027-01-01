@@ -1,0 +1,12 @@
+# High harmonics from mixed qubit clocks
+
+Given n imperfect spins pointing in one unknown equatorial direction, how accurately can one produce a qubit whose phase advances m times as fast?
+A coherent converter beats every phase estimate followed by preparation when the requested harmonic grows as the square root of the number of input spins. Its exact limiting fidelity separates thermal damping from the spacing of the target levels.
+The input polarization r is fixed and known. The channel is deterministic, and the score is the worst-phase squared fidelity of one output qubit. The two-level target may equally be encoded by the all-zero and all-one strings on m spins.
+
+Start with README.md. For assumptions and results see science/README.md.
+- science/converter.md — a finite optimization over charge paths
+- science/harmonics.md — the physical cost of a square-root harmonic
+- learning/README.md — concept map and dependencies. Use learning/bridge.md for the source and example.
+- references/README.md and references/works.json — related results and limits.
+- verification/README.md and verification/check.py — finite checks. Use the proofs for asymptotic claims.
