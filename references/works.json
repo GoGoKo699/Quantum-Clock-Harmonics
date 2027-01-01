@@ -1,0 +1,14 @@
+[
+  {
+    "authors": "Gilad Gour and Robert W. Spekkens",
+    "title": "The resource theory of quantum reference frames: manipulations and monotones",
+    "url": "https://arxiv.org/pdf/0711.0043v2",
+    "contribution": "Section III.B treats U(1)-invariant operations. A fixed charge shift gives the structure of each Kraus operator used here."
+  },
+  {
+    "authors": "Sujay Kazi and Iman Marvian",
+    "title": "Optimal Distillation of Qubit Clocks",
+    "url": "https://arxiv.org/abs/2510.08493",
+    "contribution": "Their optimized qubit-clock distillation develops the fixed-gap fidelity problem, including higher-order corrections. Here the target gap grows at the fluctuation scale. Many disjoint residue classes and both of their parity masses then contribute to a finite fidelity loss."
+  }
+]
